@@ -241,9 +241,25 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#haul-form" id="toc-haul-form" class="nav-link active" data-scroll-target="#haul-form">Haul Form</a></li>
-  <li><a href="#choosing-a-partition" id="toc-choosing-a-partition" class="nav-link" data-scroll-target="#choosing-a-partition">Choosing a Partition</a></li>
-  <li><a href="#catch-form" id="toc-catch-form" class="nav-link" data-scroll-target="#catch-form">Catch Form</a></li>
+  <li><a href="#navigation-to-catch-data" id="toc-navigation-to-catch-data" class="nav-link active" data-scroll-target="#navigation-to-catch-data">Navigation to Catch Data</a></li>
+  <li><a href="#haul-form" id="toc-haul-form" class="nav-link" data-scroll-target="#haul-form">Haul Form</a></li>
+  <li><a href="#choosing-a-partition" id="toc-choosing-a-partition" class="nav-link" data-scroll-target="#choosing-a-partition">Choosing a Partition</a>
+  <ul class="collapse">
+  <li><a href="#non-pocket-example" id="toc-non-pocket-example" class="nav-link" data-scroll-target="#non-pocket-example">Non-Pocket Example</a></li>
+  <li><a href="#pocket-example" id="toc-pocket-example" class="nav-link" data-scroll-target="#pocket-example">Pocket Example</a></li>
+  </ul></li>
+  <li><a href="#catch-form" id="toc-catch-form" class="nav-link" data-scroll-target="#catch-form">Catch Form</a>
+  <ul class="collapse">
+  <li><a href="#add-species" id="toc-add-species" class="nav-link" data-scroll-target="#add-species">Add Species</a></li>
+  <li><a href="#weighing-baskets" id="toc-weighing-baskets" class="nav-link" data-scroll-target="#weighing-baskets">Weighing Baskets</a></li>
+  <li><a href="#adding-comments" id="toc-adding-comments" class="nav-link" data-scroll-target="#adding-comments">Adding Comments</a></li>
+  <li><a href="#frozen-specimens" id="toc-frozen-specimens" class="nav-link" data-scroll-target="#frozen-specimens">Frozen specimens</a></li>
+  </ul></li>
+  <li><a href="#length-form" id="toc-length-form" class="nav-link" data-scroll-target="#length-form">Length Form</a></li>
+  <li><a href="#specimen-form" id="toc-specimen-form" class="nav-link" data-scroll-target="#specimen-form">Specimen Form</a>
+  <ul class="collapse">
+  <li><a href="#stomachs-and-gonads" id="toc-stomachs-and-gonads" class="nav-link" data-scroll-target="#stomachs-and-gonads">Stomachs and Gonads</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -269,6 +285,8 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="navigation-to-catch-data" class="level2">
+<h2 class="anchored" data-anchor-id="navigation-to-catch-data">Navigation to Catch Data</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -291,6 +309,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+</section>
 <section id="haul-form" class="level2">
 <h2 class="anchored" data-anchor-id="haul-form">Haul Form</h2>
 <table class="caption-top table">
@@ -321,24 +340,271 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="choosing-a-partition" class="level2">
 <h2 class="anchored" data-anchor-id="choosing-a-partition">Choosing a Partition</h2>
-<section id="non-pocket-example" class="level4">
-<h4 class="anchored" data-anchor-id="non-pocket-example">Non-Pocket Example</h4>
+<section id="non-pocket-example" class="level3">
+<h3 class="anchored" data-anchor-id="non-pocket-example">Non-Pocket Example</h3>
 <p><img src="../photos/CLAMS/nonpocket.png" class="img-fluid"></p>
 <p>Since there are no ‘partitions’ other than the codend, the Partition dropdown defaults to Codend and is greyed out. There is nothing to do here as it automatically selects the codend as the partition.</p>
 </section>
-<section id="pocket-example" class="level4">
-<h4 class="anchored" data-anchor-id="pocket-example">Pocket Example</h4>
+<section id="pocket-example" class="level3">
+<h3 class="anchored" data-anchor-id="pocket-example">Pocket Example</h3>
 <p><img src="../photos/CLAMS/pocket.png" class="img-fluid"></p>
 <p>In this case, a partition must be chosen FIRST using the dropdown to continue and place the information into the correct partition of the net (codend, pocket 01, etc).</p>
 </section>
 </section>
 <section id="catch-form" class="level2">
 <h2 class="anchored" data-anchor-id="catch-form">Catch Form</h2>
-<div class="table-striped" data-header-rows="0" data-aligns="l,c" data-tbl-colwidths="[50,50]">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">The Catch Form is used to keep track of the catch composition of the tow. This includes adding species, creating mixes, and weighing the species groups. Each species has a ‘parent’ that denotes where the species came from (for example the ‘SortingTable’ or ‘Mix1’). Each basket has a type that denotes how the fish in the basket are treated (for example ‘Toss’ for fish that are only weighed, ‘Measure’ for fish that require further sampling, or ‘Count’ for those that are counted and tossed).</td>
+<td style="text-align: center;"><img src="../photos/CLAMS/catch_form.png" class="img-fluid"></td>
+</tr>
+</tbody>
+</table>
+<section id="add-species" class="level3">
+<h3 class="anchored" data-anchor-id="add-species">Add Species</h3>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">Non-Mix Organisms</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">Mixes and Mix Organisms</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><p>Once you find your species or organism group, select it and determine the parent sample.</p>
+<ul>
+<li><strong>WholeHaul</strong> - Only available if some sort of subsample type (Load Cell, Volumetric, Guesstimate) is chosen in the Haul Form; used for species that are sampled from the ENTIRE net, not just the portion used as the subsample</li>
+<li><strong>SortingTable</strong> - Used most often, even when Not Subsampled is chosen in the Haul Form</li>
+<li><strong>Mix1</strong> - Only one used when there is a mix in the sample (see below for instructions on mixes)</li>
+</ul>
+<p>Click on ‘Add to List’ to add the species to the Catch Form. If you only want to enter the one species, click ‘Done’. Otherwise, continue adding species, clicking ‘Add to List’ in between.</p></td>
+<td style="text-align: center;"><p><img src="../photos/CLAMS/non_mix_species.png" class="img-fluid"></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Choose Mix1, add it with SortingTable as the parent, and click Add to List</td>
+<td style="text-align: center;"><img src="../photos/CLAMS/mix_1_add.png" class="img-fluid"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Once the Mix1 is added to the list, it becomes enabled and you can use it as the parent sample for all of the species that are in the mix.</td>
+<td style="text-align: center;"><img src="../photos/CLAMS/mix_species.png" class="img-fluid"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+<section id="weighing-baskets" class="level3">
+<h3 class="anchored" data-anchor-id="weighing-baskets">Weighing Baskets</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><p>Once you are back to the main catch form, you will need to click on the species or organism group to activate it. This will let the program know which species to use when you enter weights, print labels for frozen fish, etc.</p>
+<p><strong><em>NOTE</em></strong>: Species that are highlighted in green have some sort of additional sampling. Check the protocols if you are unsure of what to do with a green species.</p></td>
+<td style="text-align: center;"><p><img src="../photos/CLAMS/weigh_basket_1.png" class="img-fluid"></p>
+<p><img src="../photos/CLAMS/weigh_species.png" class="img-fluid"></p></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><p>Send the weight to the program by pressing Print on scale, or alternatively you can enter a manual weight by pressing the Manual Weight button. If you use a manual weight, be sure to enter a decimal point to get around a bug we haven’t fixed yet.</p>
+<p>When a basket weight is entered, a dialog will pop up to designate what type of basket it is: Count, Measure, Subsample, or Toss</p>
+<p><strong>NOTE</strong>: There is no circumstance to use the Subsample option and this will be removed in the future.</p>
+<p><em><strong>Each species MUST have either a Measure or a Count basket</strong></em></p>
+<ul>
+<li><strong>Count</strong> - Baskets where a count can be ascertained; the count can be zero; this can be used in combination with Toss baskets to create an extrapolation for the overall count</li>
+<li><strong>Measure</strong> - Baskets that will be forwarded to either the length or specimen form for further processing; this can be used in combination with Toss baskets to create an extrapolation for the overall count</li>
+<li><strong>Toss</strong> - Baskets that will not be counted or measured; every species with a Toss basket is required to have either a Count or Measure basket</li>
+</ul></td>
+<td style="text-align: center;"><p><img src="../photos/CLAMS/basket_sample_type.png" class="img-fluid"></p></td>
+</tr>
+</tbody>
+</table>
+<section id="edit-baskets" class="level4">
+<h4 class="anchored" data-anchor-id="edit-baskets">Edit Baskets</h4>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">First choose the basket of the type you would like to change then click the Edit button.</td>
+<td style="text-align: center;"><img src="../photos/CLAMS/edit_species_basket.png" class="img-fluid"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Click on either the weight, count, or sample (basket) type to edit the details</td>
+<td style="text-align: center;"><img src="../photos/CLAMS/edit_basket_type.png" class="img-fluid"></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="special-case---dealing-with-mixes" class="level4">
+<h4 class="anchored" data-anchor-id="special-case---dealing-with-mixes">Special Case - Dealing with Mixes</h4>
+<p>Two baskets are required for the overall Mix1 - A ‘Toss’ for the portion you are throwing out and a ‘Measure’ for the portion you are keeping to parse out into species. You need to measure the portion you are keeping FIRST before weighing each individual species in the subsample (‘Measure’).</p>
+<p>When the ‘Measure’ portion is weighed and separated, weigh each of the species in the mix, making sure that they are added with ‘Mix1’ as the parent.</p>
+</section>
+</section>
+<section id="adding-comments" class="level3">
+<h3 class="anchored" data-anchor-id="adding-comments">Adding Comments</h3>
+<p>To add a comment, a species must be ‘Active’. This will make sure the comment goes to the correct sample. If you have an overall comment, you can enter those in the Haul Form.</p>
+</section>
+<section id="frozen-specimens" class="level3">
+<h3 class="anchored" data-anchor-id="frozen-specimens">Frozen specimens</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><p>If you are tasked with keeping a whole frozen fish for a project, you will need to print a label. This records the fish as being taken, as well as what project to sort it under to provide metadata to the PI of the project.</p>
+<p>Also, every species in the database has a generic ‘Bag N Tag’ option in case it is something that you feel should be kept.</p></td>
+<td style="text-align: center;"><p><img src="../photos/CLAMS/print_label.png" class="img-fluid"></p></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Click on the Print Label button and a Choose Project dialog will pop up with the options. Once you click on an option, it will ask you how many you are keeping. Once the number is entered, the printer will print out a label.</td>
+<td style="text-align: center;"><img src="../photos/CLAMS/bag_and_tag.png" class="img-fluid"></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="length-form" class="level2">
+<h2 class="anchored" data-anchor-id="length-form">Length Form</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><p>The length form is used when only completing sex/lengths of fish. It is configured to automatically advance to the next fish after a length is taken, thus making this process much quicker as we move through the large number of fish.</p>
+<ul>
+<li>Make sure that you are in the correct partition by looking in the upper center.</li>
+<li>Choose the species you want to length in the upper left.</li>
+<li>You must also choose a sex.</li>
+<li>Enter the length using the length board or manual length button</li>
+<li>Continue entering lengths until you need to change the sex</li>
+<li>When done, click the Done button to exit out of the form.</li>
+</ul>
+<p>If you need to delete a measurement, select it in the table and click the Delete button</p>
+<p>If you need to make a comment, select the measurement in the table and click the Comment button.</p></td>
+<td style="text-align: center;"><p><img src="../photos/CLAMS/length_form.png" class="img-fluid"></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="specimen-form" class="level2">
+<h2 class="anchored" data-anchor-id="specimen-form">Specimen Form</h2>
+<p>The Specimen Form is for sampling that is more than just sex/length per fish. For example, hake have a lot of samples that need to be taken from them, and this is where that happens.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">First, you must choose a species from the dialog. If the species you want is not here, it was not entered as a ‘Measure’ basket, so you must go back to the Catch Form and Edit a basket.</td>
+<td style="text-align: center;"><img src="../photos/CLAMS/species_specimen.png" class="img-fluid"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Next you must choose the sampling protocol to use. If you need help figuring out what you should be using, check with the lead or the many materials around the lab to help you out.</td>
+<td style="text-align: center;"><img src="../photos/CLAMS/specimen_protocol.png" class="img-fluid"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><p>Measures in RED are required and you will be prompted if you do not enter one and try to move to the next fish. YELLOW measures are optional and are usually dependent on the amount of fish that you need to measure from per tow. For example, only 5 stomachs are collected per tow, so it is an optional measurement.</p>
+<p>To move the next fish after you have completed the measurements, click the Next button.</p>
+<p>To return to a fish to update or add measurements, click on the row in the table and it will reload the measurements for the fish.</p></td>
+<td style="text-align: center;"><p><img src="../photos/CLAMS/specimen_form.png" class="img-fluid"></p></td>
+</tr>
+</tbody>
+</table>
+<section id="stomachs-and-gonads" class="level3">
+<h3 class="anchored" data-anchor-id="stomachs-and-gonads">Stomachs and Gonads</h3>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true" href="">Stomachs</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false" href="">Gonads</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-3" role="tab" aria-controls="tabset-2-3" aria-selected="false" href="">Printing Labels</a></li></ul>
+<div class="tab-content">
+<div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><p>For stomachs, you are going to take the first 5 GOOD stomachs from a randomly selected portion of the basket. If you run into a stomach that is not good, you’ll use the comments to say why you are not taking the stomach.</p>
+<p>When you click on the Diet measurement button, you will be asked if you are taking a stomach.</p>
+<p>Click Yes if you are collecting it and putting it into a bag and No if you are not collecting it due to some issue with the stomach. Please do not click no if you are not taking a stomach because it is outside of the sample (ie, after you have taken your 5 good stomachs).</p>
+<p>If the stomach is in your sample but cannot be taken, click No and use the Comments to record the reason.</p>
+<p>Acceptable reasons:</p>
+<ul>
+<li><strong>Blown</strong> - the stomach is blown out of the mouth</li>
+<li><strong>Regurg</strong> - there is visible evidence of regurgitation (prey) in the mouth</li>
+<li><strong>Nicked</strong> - the stomach is nicked by the scientist and all contents cannot be recovered</li>
+</ul></td>
+<td style="text-align: center;"><p><img src="../photos/CLAMS/stomach.png" class="img-fluid"></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><p>For ovaries, there is a clipboard to use as a checksheet with the size bins and targets per bin. Remember that we are not keeping more than 2 ovaries per size bin per tow!</p>
+<p>When you click on the Gonad measurement button, you will be asked if you are taking an ovary.</p>
+<p>Click Yes if you are collecting it. There is no reason to ever click No here!</p></td>
+<td style="text-align: center;"><p><img src="../photos/CLAMS/ovary.png" class="img-fluid"></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="tabset-2-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-3-tab">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><p>Each stomach and gonad needs to have a label in the bag so we know how to attach the analyzed data back to the fish. One way, and the preferred way, is to use the label printer. If the printer does not work, the alternative option is to fill out a paper label.</p>
+<p>To use the printer, click on the Collect button. Since you will not be collecting a diet AND a gonad from the same fish due to the finclip differences, choose the label you want to print. Click the Print Label and Exit button.</p>
+<p>Once the label is printed, put it in the bag with the sample and store.</p>
+<p>DON’T PRESS THE PRINT BUTTON! NOTHING WILL HAPPEN! It seems counterintuitive, and it is, but this is something that hasn’t been fixed before deployment, but will be addressed in the offseason.</p></td>
+<td style="text-align: center;"><p><img src="../photos/CLAMS/label.png" class="img-fluid"></p></td>
+</tr>
+</tbody>
+</table>
+
 
 </div>
-
-
+</div>
+</div>
+</section>
 </section>
 
 </main> <!-- /main -->

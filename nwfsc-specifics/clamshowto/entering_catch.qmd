@@ -2,6 +2,8 @@
 layout: default
 title: Entering Catch
 ---
+## Navigation to Catch Data
+
 ::: {.list-table header-rows=0 aligns="l,c" tbl-colwidths="[50,50]" .table-striped}
 
 - - To enter the catch for an operation, click **‘Enter Catch’.** A prompt will appear to acknowledge which tow is set and the current haul in the database. Press **‘Proceed’** to continue if the number displayed is correct, or you can click **‘Edit past haul’** to change the current haul to a previous one.
@@ -38,13 +40,13 @@ title: Entering Catch
 
 ## Choosing a Partition
 
-#### Non-Pocket Example
+### Non-Pocket Example
 
 ![](../photos/CLAMS/nonpocket.png)
 
 Since there are no ‘partitions’ other than the codend, the Partition dropdown defaults to Codend and is greyed out. There is nothing to do here as it automatically selects the codend as the partition.
 
-#### Pocket Example
+### Pocket Example
 
 ![](../photos/CLAMS/pocket.png)
 
@@ -55,7 +57,188 @@ In this case, a partition must be chosen FIRST using the dropdown to continue an
 
 ::: {.list-table header-rows=0 aligns="l,c" tbl-colwidths="[50,50]" .table-striped}
 
+- - The Catch Form is used to keep track of the catch composition of the tow. This includes adding species, creating mixes, and weighing the species groups. Each species has a ‘parent’ that denotes where the species came from (for example the ‘SortingTable’ or ‘Mix1’). Each basket has a type that denotes how the fish in the basket are treated (for example ‘Toss’ for fish that are only weighed, ‘Measure’ for fish that require further sampling, or ‘Count' for those that are counted and tossed).
+  - ![](../photos/CLAMS/catch_form.png)
+
+:::
+
+### Add Species
+
+:::{.panel-tabset} 
+
+### Non-Mix Organisms 
+::: {.list-table header-rows=0 aligns="l,c" tbl-colwidths="[50,50]" .table-striped}
+- - Once you find your species or organism group, select it and determine the parent sample.
+
+    * **WholeHaul** - Only available if some sort of subsample type (Load Cell, Volumetric, Guesstimate) is chosen in the Haul Form; used for species that are sampled from the ENTIRE net, not just the portion used as the subsample
+    * **SortingTable** - Used most often, even when Not Subsampled is chosen in the Haul Form
+    * **Mix1** - Only one used when there is a mix in the sample (see below for instructions on mixes)
+
+    Click on ‘Add to List’ to add the species to the Catch Form. If you only want to enter the one species, click ‘Done’. Otherwise, continue adding species, clicking ‘Add to List’ in between.
+  - ![](../photos/CLAMS/non_mix_species.png)
+:::
+
+### Mixes and Mix Organisms 
+
+::: {.list-table header-rows=0 aligns="l,c" tbl-colwidths="[50,50]" .table-striped}
+- - Choose Mix1, add it with SortingTable as the parent, and click Add to List 
+  - ![](../photos/CLAMS/mix_1_add.png)
+- - Once the Mix1 is added to the list, it becomes enabled and you can use it as the parent sample for all of the species that are in the mix.
+  - ![](../photos/CLAMS/mix_species.png)
+
+:::
+
+:::
+
+### Weighing Baskets
+
+::: {.list-table header-rows=0 aligns="l,c" tbl-colwidths="[50,50]" .table-striped}
+
+- - Once you are back to the main catch form, you will need to click on the species or organism group to activate it. This will let the program know which species to use when you enter weights, print labels for frozen fish, etc.
+
+    **_NOTE_**: Species that are highlighted in green have some sort of additional sampling. Check the protocols if you are unsure of what to do with a green species.
+
+  - ![](../photos/CLAMS/weigh_basket_1.png)
+
+    ![](../photos/CLAMS/weigh_species.png)
+- - Send the weight to the program by pressing Print on scale, or alternatively you can enter a manual weight by pressing the Manual Weight button. If you use a manual weight, be sure to enter a decimal point to get around a bug we haven’t fixed yet.
+
+    When a basket weight is entered, a dialog will pop up to designate what type of basket it is: Count, Measure, Subsample, or Toss
+
+    **NOTE**: There is no circumstance to use the Subsample option and this will be removed in the future.
+
+    _**Each species MUST have either a Measure or a Count basket**_
+
+    * **Count** - Baskets where a count can be ascertained; the count can be zero; this can be used in combination with Toss baskets to create an extrapolation for the overall count
+    * **Measure** - Baskets that will be forwarded to either the length or specimen form for further processing; this can be used in combination with Toss baskets to create an extrapolation for the overall count
+    * **Toss** - Baskets that will not be counted or measured; every species with a Toss basket is required to have either a Count or Measure basket
+  - ![](../photos/CLAMS/basket_sample_type.png)
+
+:::
+
+#### Edit Baskets
+
+::: {.list-table header-rows=0 aligns="l,c" tbl-colwidths="[50,50]" .table-striped}
+
+- - First choose the basket of the type you would like to change then click the Edit button.
+  - ![](../photos/CLAMS/edit_species_basket.png)
+- - Click on either the weight, count, or sample (basket) type to edit the details
+  - ![](../photos/CLAMS/edit_basket_type.png)
+
+:::
+
+#### Special Case - Dealing with Mixes
+
+Two baskets are required for the overall Mix1 - A ‘Toss’ for the portion you are throwing out and a ‘Measure’ for the portion you are keeping to parse out into species. You need to measure the portion you are keeping FIRST before weighing each individual species in the subsample (‘Measure’).
+
+When the ‘Measure’ portion is weighed and separated, weigh each of the species in the mix, making sure that they are added with ‘Mix1’ as the parent.
 
 
+### Adding Comments
+
+To add a comment, a species must be ‘Active’. This will make sure the comment goes to the correct sample. If you have an overall comment, you can enter those in the Haul Form.
+
+### Frozen specimens 
+
+::: {.list-table header-rows=0 aligns="l,c" tbl-colwidths="[50,50]" .table-striped}
+
+- - If you are tasked with keeping a whole frozen fish for a project, you will need to print a label. This records the fish as being taken, as well as what project to sort it under to provide metadata to the PI of the project.
+    
+    Also, every species in the database has a generic ‘Bag N Tag’ option in case it is something that you feel should be kept.
+  - ![](../photos/CLAMS/print_label.png)
+- - Click on the Print Label button and a Choose Project dialog will pop up with the options. Once you click on an option, it will ask you how many you are keeping. Once the number is entered, the printer will print out a label.
+  - ![](../photos/CLAMS/bag_and_tag.png)
+
+:::
+
+## Length Form
+
+::: {.list-table header-rows=0 aligns="l,c" tbl-colwidths="[50,50]" .table-striped}
+
+- - The length form is used when only completing sex/lengths of fish. It is configured to automatically advance to the next fish after a length is taken, thus making this process much quicker as we move through the large number of fish.
+  
+    * Make sure that you are in the correct partition by looking in the upper center.
+    * Choose the species you want to length in the upper left.
+    * You must also choose a sex.
+    * Enter the length using the length board or manual length button
+    * Continue entering lengths until you need to change the sex
+    * When done, click the Done button to exit out of the form.
+
+    If you need to delete a measurement, select it in the table and click the Delete button
+
+    If you need to make a comment, select the measurement in the table and click the Comment button.
+
+  - ![](../photos/CLAMS/length_form.png)
+
+:::
+
+## Specimen Form
+
+The Specimen Form is for sampling that is more than just sex/length per fish. For example, hake have a lot of samples that need to be taken from them, and this is where that happens.
+
+::: {.list-table header-rows=0 aligns="l,c" tbl-colwidths="[50,50]" .table-striped}
+
+- - First, you must choose a species from the dialog. If the species you want is not here, it was not entered as a ‘Measure’ basket, so you must go back to the Catch Form and Edit a basket.
+  - ![](../photos/CLAMS/species_specimen.png)
+- - Next you must choose the sampling protocol to use. If you need help figuring out what you should be using, check with the lead or the many materials around the lab to help you out.
+  - ![](../photos/CLAMS/specimen_protocol.png)
+- - Measures in RED are required and you will be prompted if you do not enter one and try to move to the next fish. YELLOW measures are optional and are usually dependent on the amount of fish that you need to measure from per tow. For example, only 5 stomachs are collected per tow, so it is an optional measurement.
+  
+    To move the next fish after you have completed the measurements, click the Next button.
+
+    To return to a fish to update or add measurements, click on the row in the table and it will reload the measurements for the fish.
+  - ![](../photos/CLAMS/specimen_form.png)
+
+
+:::
+
+### Stomachs and Gonads
+
+:::{.panel-tabset} 
+
+### Stomachs
+::: {.list-table header-rows=0 aligns="l,c" tbl-colwidths="[50,50]" .table-striped}
+
+- - For stomachs, you are going to take the first 5 GOOD stomachs from a randomly selected portion of the basket. If you run into a stomach that is not good, you’ll use the comments to say why you are not taking the stomach.
+
+    When you click on the Diet measurement button, you will be asked if you are taking a stomach. 
+
+    Click Yes if you are collecting it and putting it into a bag and No if you are not collecting it due to some issue with the stomach. Please do not click no if you are not taking a stomach because it is outside of the sample (ie, after you have taken your 5 good stomachs).
+
+    If the stomach is in your sample but cannot be taken, click No and use the Comments to record the reason.
+
+    Acceptable reasons:
+    
+    * **Blown** - the stomach is blown out of the mouth
+    * **Regurg** - there is visible evidence of regurgitation (prey) in the mouth
+    * **Nicked** - the stomach is nicked by the scientist and all contents cannot be recovered
+  - ![](../photos/CLAMS/stomach.png)
+
+:::
+
+### Gonads
+::: {.list-table header-rows=0 aligns="l,c" tbl-colwidths="[50,50]" .table-striped}
+- - For ovaries, there is a clipboard to use as a checksheet with the size bins and targets per bin. Remember that we are not keeping more than 2 ovaries per size bin per tow!
+
+    When you click on the Gonad measurement button, you will be asked if you are taking an ovary.
+
+    Click Yes if you are collecting it. There is no reason to ever click No here! 
+
+  - ![](../photos/CLAMS/ovary.png)
+
+:::
+
+### Printing Labels
+::: {.list-table header-rows=0 aligns="l,c" tbl-colwidths="[50,50]" .table-striped}
+
+- - Each stomach and gonad needs to have a label in the bag so we know how to attach the analyzed data back to the fish. One way, and the preferred way, is to use the label printer. If the printer does not work, the alternative option is to fill out a paper label.
+
+    To use the printer, click on the Collect button. Since you will not be collecting a diet AND a gonad from the same fish due to the finclip differences, choose the label you want to print. Click the Print Label and Exit button.
+
+    Once the label is printed, put it in the bag with the sample and store.
+
+    DON’T PRESS THE PRINT BUTTON! NOTHING WILL HAPPEN! It seems counterintuitive, and it is, but this is something that hasn’t been fixed before deployment, but will be addressed in the offseason.
+
+  - ![](../photos/CLAMS/label.png)
 
 :::

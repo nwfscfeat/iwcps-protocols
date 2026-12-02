@@ -1,0 +1,11 @@
+---
+layout: default
+title: Finishing a Tow
+---
+
+When you have completed the data entry for the catch and are back on the original Enter Catch dialog, click on Finished processing haul.
+
+* Exit out of the program
+* Shutdown the computer
+* Turn off the box
+
