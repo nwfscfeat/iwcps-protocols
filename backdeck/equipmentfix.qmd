@@ -1,0 +1,28 @@
+---
+layout: default
+title: Station Equipment Guides
+---
+
+## Scales
+
+small, medium, large
+
+set up and troubleshooting
+
+## SBEs
+
+how to set them up and download them
+
+## Ichthysticks
+
+how to set them up and calibrate
+
+## scanners
+
+how to use and important info on pairing
+
+MUST BE AT THE WORK STATION WHEN CLAMS IS STARTED OR IT WONT PAIR
+
+## printers
+
+how to and troubleshooting

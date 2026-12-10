@@ -1,11 +1,12 @@
 ---
 layout: default
-title: Setting up back deck computers
+title: Setting Up Wetlab Stations
 ---
 
 The back deck blah blah blah
 
 Stations:
+
 * Computer box
 * Monitor
 * Cables

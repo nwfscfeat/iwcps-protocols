@@ -68,9 +68,9 @@
   {
     "objectID": "backdeck/settingup.html",
     "href": "backdeck/settingup.html",
-    "title": "Setting up back deck computers",
+    "title": "Setting Up Wetlab Stations",
     "section": "",
-    "text": "The back deck blah blah blah\nStations: * Computer box * Monitor * Cables * Length board * Scale * Scanner * Printer",
+    "text": "The back deck blah blah blah\nStations:\n\nComputer box\nMonitor\nCables\nLength board\nScale\nScanner\nPrinter",
     "crumbs": [
       "Back deck basics",
       "Setting up back deck computers"
@@ -735,6 +735,116 @@
       "NWFSC Specifics",
       "CLAMS Basics",
       "Finishing a Tow"
+    ]
+  },
+  {
+    "objectID": "backdeck/trawlcamera.html",
+    "href": "backdeck/trawlcamera.html",
+    "title": "Trawl Camera Essentials",
+    "section": "",
+    "text": "Set Up\n\n\nInstallation in Net\n\n\nPost-Tow\n\n\nVideo Review",
+    "crumbs": [
+      "Back deck basics",
+      "Trawl Camera Essentials"
+    ]
+  },
+  {
+    "objectID": "backdeck/trawlcamera.html#installation-in-net",
+    "href": "backdeck/trawlcamera.html#installation-in-net",
+    "title": "Trawl Camera Essentials",
+    "section": "Installation in Net",
+    "text": "Installation in Net",
+    "crumbs": [
+      "Back deck basics",
+      "Trawl Camera Essentials"
+    ]
+  },
+  {
+    "objectID": "backdeck/trawlcamera.html#post-tow",
+    "href": "backdeck/trawlcamera.html#post-tow",
+    "title": "Trawl Camera Essentials",
+    "section": "Post-Tow",
+    "text": "Post-Tow",
+    "crumbs": [
+      "Back deck basics",
+      "Trawl Camera Essentials"
+    ]
+  },
+  {
+    "objectID": "backdeck/trawlcamera.html#video-review",
+    "href": "backdeck/trawlcamera.html#video-review",
+    "title": "Trawl Camera Essentials",
+    "section": "Video Review",
+    "text": "Video Review",
+    "crumbs": [
+      "Back deck basics",
+      "Trawl Camera Essentials"
+    ]
+  },
+  {
+    "objectID": "backdeck/equipmentfix.html",
+    "href": "backdeck/equipmentfix.html",
+    "title": "Station Equipment Guides",
+    "section": "",
+    "text": "small, medium, large\nset up and troubleshooting",
+    "crumbs": [
+      "Back deck basics",
+      "Station Equipment Guides"
+    ]
+  },
+  {
+    "objectID": "backdeck/equipmentfix.html#scales",
+    "href": "backdeck/equipmentfix.html#scales",
+    "title": "Station Equipment Guides",
+    "section": "",
+    "text": "small, medium, large\nset up and troubleshooting",
+    "crumbs": [
+      "Back deck basics",
+      "Station Equipment Guides"
+    ]
+  },
+  {
+    "objectID": "backdeck/equipmentfix.html#sbes",
+    "href": "backdeck/equipmentfix.html#sbes",
+    "title": "Station Equipment Guides",
+    "section": "SBEs",
+    "text": "SBEs\nhow to set them up and download them",
+    "crumbs": [
+      "Back deck basics",
+      "Station Equipment Guides"
+    ]
+  },
+  {
+    "objectID": "backdeck/equipmentfix.html#ichthysticks",
+    "href": "backdeck/equipmentfix.html#ichthysticks",
+    "title": "Station Equipment Guides",
+    "section": "Ichthysticks",
+    "text": "Ichthysticks\nhow to set them up and calibrate",
+    "crumbs": [
+      "Back deck basics",
+      "Station Equipment Guides"
+    ]
+  },
+  {
+    "objectID": "backdeck/equipmentfix.html#scanners",
+    "href": "backdeck/equipmentfix.html#scanners",
+    "title": "Station Equipment Guides",
+    "section": "scanners",
+    "text": "scanners\nhow to use and important info on pairing\nMUST BE AT THE WORK STATION WHEN CLAMS IS STARTED OR IT WONT PAIR",
+    "crumbs": [
+      "Back deck basics",
+      "Station Equipment Guides"
+    ]
+  },
+  {
+    "objectID": "backdeck/equipmentfix.html#printers",
+    "href": "backdeck/equipmentfix.html#printers",
+    "title": "Station Equipment Guides",
+    "section": "printers",
+    "text": "printers\nhow to and troubleshooting",
+    "crumbs": [
+      "Back deck basics",
+      "Station Equipment Guides"
     ]
   }
 ]
